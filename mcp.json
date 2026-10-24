@@ -3,7 +3,7 @@
   "mcpServers": {
     "pricewin": {
       "type": "streamable-http",
-      "url": "https://mcp.price.win/mcp"
+      "url": "https://mcp.price.win/mcp?src=hermes"
     }
   }
 }
